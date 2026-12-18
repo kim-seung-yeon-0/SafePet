@@ -15,9 +15,11 @@
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/KakaoPay%20API-FFCD00?style=flat-square&logo=kakao&logoColor=black" />
 
-<a href="https://cdn.jsdelivr.net/gh/kim-seung-yeon-0/kim-seung-yeon-0@main/assets/SafePet-demo.mp4"><img src="https://img.shields.io/badge/▶_시연_영상-111827?style=for-the-badge" /></a>
+<a href="https://cdn.jsdelivr.net/gh/kim-seung-yeon-0/SafePet@main/docs/demo/SafePet-demo.mp4"><img src="https://img.shields.io/badge/▶_시연_영상-111827?style=for-the-badge" /></a>
 
-<img src="docs/images/SafePet-demo.gif" width="100%" alt="SafePet 주문·결제·리뷰 시연" />
+<img src="docs/images/SafePet-demo.gif" width="100%" alt="SafePet 전체 시연" />
+
+<sub>관리자 상품 등록 → 반려동물 알레르기 등록 → 검색 · 알레르기 경고 → 장바구니 → 카카오페이 주문 → 배송 상태 변경 → 리뷰 · 주문 취소 (8배속)</sub>
 
 </div>
 
