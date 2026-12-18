@@ -16,7 +16,7 @@
 <img src="https://img.shields.io/badge/KakaoPay%20API-FFCD00?style=flat-square&logo=kakao&logoColor=black" />
 
 <a href="https://cdn.jsdelivr.net/gh/kim-seung-yeon-0/SafePet@main/docs/demo/SafePet-demo.mp4"><img src="https://img.shields.io/badge/▶_시연_영상-111827?style=for-the-badge" /></a>
-<a href="https://app.notion.com/p/2-SafePet-41acf645579e81a38f03c55bafc1622b"><img src="https://img.shields.io/badge/📒_프로젝트_문서(Notion)-000000?style=for-the-badge&logo=notion&logoColor=white" /></a>
+<a href="https://bow-navy-db3.notion.site/2-SafePet-41acf645579e81a38f03c55bafc1622b"><img src="https://img.shields.io/badge/📒_프로젝트_문서(Notion)-000000?style=for-the-badge&logo=notion&logoColor=white" /></a>
 
 <img src="docs/images/SafePet-demo.gif" width="100%" alt="SafePet 전체 시연" />
 
